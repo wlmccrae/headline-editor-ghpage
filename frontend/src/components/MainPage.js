@@ -115,6 +115,7 @@ function MainPage() {
             <div className="searches">
                 <Center><Heading as='h1' size='xl' color="brand.100">Headline Editor</Heading></Center>
                 <Center><Text fontSize='xl' marginBottom='8px' color="brand.100" textAlign='center'>Play with NY Times Headlines from the Archives</Text></Center>
+                <Center><Text fontSize='xl' marginBottom='8px' color="brand.400" textAlign='center'>The NY Times will retire its API at the end of 2026, ending access to its archives.<br />Thank you for all of the interesting headlines you have created over the past few years with this tool.</Text></Center>
                 <Center marginBottom='12px'>
                     <FormControl display='flex' alignItems='center' width='auto'>
                         <Switch
